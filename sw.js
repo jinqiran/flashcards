@@ -1,4 +1,4 @@
-const CACHE_NAME = 'flashcardo-20261212235940';
+const CACHE_NAME = 'flashcardo-20261213000118';
 const CORE_ASSETS = [
   './',
   './index.html',
